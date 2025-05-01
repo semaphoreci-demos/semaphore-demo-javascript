@@ -79,6 +79,7 @@ blocks:
       prologue:
         commands:
           - checkout
+          - nvm install
           - nvm use
           - node --version
           - npm --version
